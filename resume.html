@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanika | Resume</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#0d0b14;color:#f5f3ff}
+nav{background:#171323;padding:20px;display:flex;justify-content:center;gap:20px;flex-wrap:wrap;position:sticky;top:0;border-bottom:1px solid #302344;z-index:10}
+nav a{color:#ddd6fe;text-decoration:none;font-weight:bold}
+nav a:hover{color:#c4a5ff}
+.container{max-width:1000px;margin:auto;padding:25px}
+.profile{display:flex;align-items:center;gap:35px;padding:35px;background:#171323;border:1px solid #302344;border-radius:22px;margin:30px 0;flex-wrap:wrap}
+.photo{width:230px;height:280px;border:3px solid #b794f4;border-radius:20px;overflow:hidden;box-shadow:0 0 25px #8b5cf633}
+.photo img{width:100%;height:100%;object-fit:cover}
+.intro{flex:1;min-width:250px}
+.intro small{color:#c4a5ff;letter-spacing:3px}
+.intro h1{font-size:38px;margin:15px 0}
+.intro h1 span{color:#c4a5ff}
+.intro h3{color:#d8b4fe;margin-bottom:15px}
+.intro p{color:#c9c2d9;line-height:1.8}
+.section{background:#171323;border:1px solid #302344;border-radius:20px;padding:30px;margin:25px 0}
+.section:hover{border-color:#a78bfa;box-shadow:0 0 20px #8b5cf622}
+.section h2{color:#c4a5ff;margin-bottom:20px}
+.section p{line-height:1.8;color:#d1cadd}
+.edu{border-left:3px solid #a78bfa;padding-left:20px;margin:25px 0}
+.edu h3{color:white;margin-bottom:8px}
+.edu p{color:#b9b3c9}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #403052;padding:13px;text-align:left}
+th{color:#c4a5ff;background:#241b35}
+td{color:#ddd6fe}
+.skills{display:flex;flex-wrap:wrap;gap:12px}
+.skills span{background:#241b35;border:1px solid #513b70;color:#d8b4fe;padding:12px 18px;border-radius:25px}
+.project{background:#241b35;padding:20px;border-radius:14px;margin:15px 0}
+.project h3{color:#d8b4fe;margin-bottom:10px}
+.project p{color:#d1cadd}
+ul{padding-left:25px;color:#ddd6fe;line-height:2}
+footer{text-align:center;padding:25px;color:#a69bb9;border-top:1px solid #302344}
+@media(max-width:650px){
+.profile{justify-content:center;text-align:center}
+.intro h1{font-size:30px}
+.photo{width:200px;height:250px}
+.section{padding:20px}
+th,td{padding:8px;font-size:13px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="resume.html">Resume</a>
+<a href="biodata.html">Bio-data</a>
+<a href="skills.html">Skills</a>
+<a href="projects.html">Projects</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+
+<header class="profile">
+<div class="photo">
+<img src="photo.jpg" alt="Sanika Profile Photo">
+</div>
+
+<div class="intro">
+<small>PROFESSIONAL RESUME</small>
+<h1>Sanika <span>CV</span></h1>
+<h3>Computer Science Engineering Student</h3>
+<p>
+A budding software professional interested in programming,
+web development and technology. I am continuously improving
+my technical knowledge, problem-solving skills and practical
+experience through learning and projects.
+</p>
+</div>
+</header>
+
+<section class="section">
+<h2>Career Objective</h2>
+<p>
+To pursue a challenging career in the technology field where I can
+apply my knowledge, develop practical skills, contribute to
+meaningful projects and continuously grow as a software professional.
+I am eager to learn new technologies and improve my problem-solving abilities.
+</p>
+</section>
+
+<section class="section">
+<h2>Education</h2>
+
+<div class="edu">
+<h3>Bachelor of Engineering – Computer Science</h3>
+<p>Rajeev Institute of Technology, Hassan</p>
+<p>Currently pursuing 3rd Year</p>
+</div>
+
+<div class="edu">
+<h3>Pre-University Course (PUC)</h3>
+<p>BGS PU College, Belur</p>
+<p>2024</p>
+</div>
+
+<div class="edu">
+<h3>SSLC</h3>
+<p>United Academy English Medium School, Belur</p>
+<p>2022</p>
+</div>
+</section>
+
+<section class="section">
+<h2>Academic Details</h2>
+<table>
+<tr><th>Qualification</th><th>Institution</th><th>Year</th></tr>
+<tr><td>BE – CSE</td><td>Rajeev Institute of Technology, Hassan</td><td>Present</td></tr>
+<tr><td>PUC</td><td>BGS PU College, Belur</td><td>2024</td></tr>
+<tr><td>SSLC</td><td>United Academy English Medium School, Belur</td><td>2022</td></tr>
+</table>
+</section>
+
+<section class="section">
+<h2>Technical Skills</h2>
+<div class="skills">
+<span>C Programming</span>
+<span>Python</span>
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+<span>SQL</span>
+<span>DBMS</span>
+</div>
+</section>
+
+<section class="section">
+<h2>Projects</h2>
+
+<div class="project">
+<h3>01. Deepfake Image Detection using AI & ML</h3>
+<p>Developing a CNN-based model to classify images as real or manipulated using machine learning concepts.</p>
+</div>
+
+<div class="project">
+<h3>02. Student Registration Website</h3>
+<p>A web application designed with input fields, validation and confirmation features.</p>
+</div>
+
+<div class="project">
+<h3>03. Personal Portfolio Website</h3>
+<p>A multi-page website showcasing my profile, resume, bio-data, skills, projects and contact information.</p>
+</div>
+</section>
+
+<section class="section">
+<h2>Strengths</h2>
+<ul>
+<li>Quick Learner</li>
+<li>Teamwork and Collaboration</li>
+<li>Positive Attitude</li>
+<li>Adaptability</li>
+<li>Time Management</li>
+<li>Problem Solving</li>
+</ul>
+</section>
+
+<section class="section">
+<h2>Activities & Achievements</h2>
+<ul>
+<li>Participated in academic and technical learning activities.</li>
+<li>Exploring programming and software development.</li>
+<li>Engaged in placement-oriented training and skill development.</li>
+</ul>
+</section>
+
+<section class="section">
+<h2>Declaration</h2>
+<p>I hereby declare that the information provided above is true and correct to the best of my knowledge and belief.</p>
+<br>
+<p><b>Name:</b> Sanika cv</p>
+<p><b>Place:</b> Hassan</p>
+</section>
+
+</div>
+
+<footer>© 2026 Sanika | Professional Resume</footer>
+</body>
+</html>
